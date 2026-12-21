@@ -9,51 +9,37 @@ window.ATLAS_SITE = {
     {
       name: 'SaverYou',
       slug: 'saveryou',
-      description: 'Archives Telegram Business chats, including edits and deleted messages.',
-      stack: ['Python', 'PostgreSQL', 'Docker', 'Telegram Business API'],
-      art: 'archive',
-      features: ['HTML export', 'Admin dashboard', 'Telegram Stars subscriptions'],
-      linkLabel: 'Open in Telegram',
+      description: 'I built a Telegram Business archive that keeps the original message when someone edits or deletes it.',
       url: 'https://t.me/SaverYouRobot'
     },
     {
       name: 'LinkScope',
       slug: 'linkscope',
-      description: 'A desktop workspace for mapping connections in OSINT investigations.',
-      stack: ['Rust', 'Tauri', 'TypeScript'],
-      art: 'network',
+      description: 'Map connections in OSINT investigations on your desktop.',
       url: 'https://github.com/atlasru/linkscope'
     },
     {
       name: 'dot.',
       slug: 'dot',
       description: 'A VPN client for Android and Windows built around Xray-core.',
-      stack: ['Kotlin', 'Jetpack Compose', 'Xray-core'],
-      art: 'route',
       url: 'https://github.com/atlasru/dot'
     },
     {
       name: 'Prism',
       slug: 'prism',
-      description: 'A Windows client for DDNet with custom visuals and interface tweaks.',
-      stack: ['C++', 'DDNet', 'Windows'],
-      art: 'prism',
+      description: 'A custom DDNet client for Windows.',
       url: 'https://github.com/atlasru/prism'
     },
     {
       name: 'SpectraScan',
       slug: 'spectrascan',
-      description: 'Detects and tracks objects on Android without sending camera footage to a server.',
-      stack: ['Kotlin', 'ONNX', 'CameraX'],
-      art: 'target',
+      description: 'Offline object detection and tracking on Android.',
       url: 'https://github.com/atlasru/SpectraScan'
     },
     {
       name: 'HAU',
       slug: 'hau',
-      description: 'An experimental messenger that connects peers directly over Tox.',
-      stack: ['C++', 'Qt/QML', 'Tox'],
-      art: 'peers',
+      description: 'An experimental peer-to-peer messenger built on Tox.',
       url: 'https://github.com/atlasru/hau'
     }
   ],

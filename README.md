@@ -1,9 +1,11 @@
 # atlas.is-a.dev
 
-Yan’s personal portfolio. Open `index.html` in a browser or serve this folder as a static site. No build step or external fonts are required.
+A static personal site. Open `index.html` directly or serve the folder on GitHub Pages.
 
-- Edit projects, contact links and technology groups in `site.config.js`. Keep the initial SaverYou entry and contact links in `index.html` in sync for visitors without JavaScript.
-- `projects.png` contains six pixel icons. The `art` field selects a sprite through `styles.css`.
-- `lookout.png` is the landscape behind the introduction. The tower light and smooth scrolling respect reduced motion.
-- `app.js` renders the project list, updates the Europe/Moscow clock and fetches recent public activity from GitHub. If the API is unavailable, the profile link remains visible.
-- Refresh asset query strings in `index.html` after changing versioned files to avoid stale GitHub Pages caches.
+- `site.config.js` contains links, projects and the stack. The first feature uses the `saveryou` slug. Keep its HTML fallback and the contact links in sync when changing them.
+- `lookout.png` and `portrait.png` are independent pixel compositions. The portrait illustration is selected up to 640 CSS pixels. Both work without scripts.
+- `lake.js` draws a transparent overlay for reflections and window light. It stops outside the viewport, in background tabs and with reduced motion.
+- `sample.html` uses the markup and styles of a SaverYou HTML export with a fictional conversation. `export.png` is a browser screenshot of the message area with the edit history expanded.
+- `app.js` renders project rows and the Moscow clock. Public GitHub events are optional. If the API is unavailable, the activity section links to the profile.
+
+Refresh asset query strings when changing cached files.

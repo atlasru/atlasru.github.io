@@ -46,24 +46,19 @@
     li.id = project.slug;
     const link = element('a', '', 'project');
     link.href = project.url;
-    const icon = element('span', '', 'icon ' + project.art);
-    icon.setAttribute('aria-hidden', 'true');
-    const copy = element('div');
-    const stack = project.stack.map(item => item.replaceAll(' ', '\u00a0'));
-    copy.append(element('p', project.description), element('small', stack.join(' · ')));
-    const action = element('span', project.linkLabel || 'Open on GitHub', 'sr-only');
-    link.append(icon, element('h3', project.name), copy, action,
-      document.querySelector('.more svg').cloneNode(true));
+    const arrow = element('span', '↗');
+    arrow.setAttribute('aria-hidden', 'true');
+    link.append(element('h3', project.name), element('p', project.description), arrow);
     li.append(link);
-    if (project.features?.length) {
-      const details = element('details');
-      details.append(element('summary', 'Features'), element('p', project.features.join(' · ')));
-      li.append(details);
-    }
     return li;
   }
 
-  byId('projectList').replaceChildren(...projects.map(projectRow));
+  const featured = projects.find(project => project.slug === 'saveryou');
+  if (featured) {
+    document.querySelector('.feature p').textContent = featured.description;
+    document.querySelector('.feature a').href = featured.url;
+  }
+  byId('projectList').replaceChildren(...projects.filter(p => p !== featured).map(projectRow));
   for (const group of stackGroups) {
     byId('groups').append(element('dt', group.label), element('dd', group.items.join(', ')));
   }

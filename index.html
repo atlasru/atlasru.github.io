@@ -3,75 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d0e14">
+  <meta name="theme-color" content="#090e19">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Yan (atlas) — software developer in Moscow. Projects in privacy, networking and open-source intelligence.">
-  <title>atlas. — Yan’s portfolio</title>
-  <link rel="icon" href="./favicon.svg?v=lookout1" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=lookout1">
-  <script src="./site.config.js?v=lookout1" defer></script>
-  <script src="./app.js?v=lookout1" defer></script>
+  <meta name="description" content="Atlas — Yan’s personal site. Privacy, networking and open-source intelligence.">
+  <title>atlas — night watch</title>
+  <link rel="icon" href="./favicon.svg?v=station" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css?v=station">
+  <script src="./site.config.js?v=station" defer></script>
+  <script src="./app.js?v=station" defer></script>
+  <script src="./lake.js" defer></script>
 </head>
 <body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="github" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.16c-3.24.71-3.92-1.37-3.92-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.74-1.56-2.58-.3-5.3-1.3-5.3-5.76 0-1.27.46-2.31 1.2-3.13-.12-.29-.52-1.48.12-3.09 0 0 .98-.31 3.2 1.2a11 11 0 0 1 5.84 0c2.22-1.51 3.19-1.2 3.19-1.2.64 1.61.24 2.8.12 3.09.75.82 1.2 1.86 1.2 3.13 0 4.47-2.72 5.46-5.31 5.75.42.36.79 1.07.79 2.16v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/>
-    </symbol>
-    <symbol id="plane" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M21.87 2.8 2.3 10.36c-1.7.67-1.67 1.57-.29 2l5.02 1.57L18.67 6.6c.56-.34 1.07-.15.65.22l-9.43 8.52-.36 5.13c.52 0 .75-.23 1.04-.5l2.4-2.33 4.98 3.67c.92.5 1.58.24 1.81-.85l3.28-15.45c.34-1.35-.52-2-1.17-2.21Z"/>
-    </symbol>
-    <symbol id="mail" viewBox="0 0 24 24">
-      <g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></g>
-    </symbol>
-    <symbol id="arrow" viewBox="0 0 24 24">
-      <path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.8"/>
-    </symbol>
-  </svg>
-
-  <header class="wrap">
-    <a class="brand" href="#top" aria-label="Atlas home"><img src="./favicon.svg?v=lookout1" alt="" width="34" height="30">atlas<span>.</span></a>
-    <nav aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#stack">Stack</a>
-      <a href="#activity">Activity</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="location">
-      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M10 5v5l3 2"/></svg>
-      Moscow <time id="clock">UTC+3</time>
-    </div>
-  </header>
-
-  <main id="main">
-    <section id="about" aria-labelledby="intro">
-      <div class="sky" aria-hidden="true">
-        <div class="scene"><img src="./lookout.png" alt="" width="800" height="280" fetchpriority="high"></div>
+  <a class="skip" href="#work">Skip to projects</a>
+  <main>
+    <section id="about" aria-labelledby="title">
+      <div class="view">
+        <picture>
+          <source media="(max-width: 640px)" srcset="./portrait.png" width="346" height="410">
+          <img width="800" height="410" src="./lookout.png?v=station" fetchpriority="high"
+            alt="An amber window in a lookout above a moonlit lake. Beyond the pines, a few lights follow the far shore.">
+        </picture>
+        <canvas aria-hidden="true" hidden></canvas>
       </div>
-      <div class="wrap">
-        <h1 id="intro">Hey, I’m Yan<span>.</span></h1>
-        <p>I build tools for privacy, networking, and open-source intelligence.</p>
-        <div class="social">
-          <a data-profile="github" href="https://github.com/atlasru"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
-          <a data-profile="telegram" href="https://t.me/payloadlol"><svg aria-hidden="true"><use href="#plane"/></svg>Telegram</a>
-          <a data-profile="email" href="mailto:gen0l@protonmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>Email</a>
-        </div>
+      <header>
+        <h1 id="title"><img src="./atlas.svg" alt="atlas" width="105" height="28"></h1>
+        <div class="location">Moscow <time id="clock">UTC+3</time></div>
+      </header>
+      <div class="note">
+        <p>I’m Yan. I build privacy tools and software for open‑source investigations.</p>
+        <nav class="social" aria-label="Find me">
+          <a data-profile="github" href="https://github.com/atlasru">GitHub ↗</a>
+          <a data-profile="telegram" href="https://t.me/payloadlol">Telegram ↗</a>
+          <a data-profile="email" href="mailto:gen0l@protonmail.com">Email ↗</a>
+        </nav>
       </div>
+      <a class="down" href="#work"><span aria-hidden="true">↓</span> Projects</a>
     </section>
 
     <section id="work" class="wrap" aria-labelledby="projects">
       <div class="section-head">
-        <h2 id="projects">Selected work</h2>
-        <a class="more" href="https://github.com/atlasru?tab=repositories">All repositories <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <h2 id="projects">Projects</h2>
+        <a class="more" href="https://github.com/atlasru?tab=repositories">All repositories ↗</a>
       </div>
-      <ul id="projectList">
-        <li id="saveryou"><a class="project" href="https://t.me/SaverYouRobot">
-          <span class="icon archive" aria-hidden="true"></span>
+      <article id="saveryou">
+        <div class="feature">
           <h3>SaverYou</h3>
-          <span>Archives Telegram Business chats, including edits and deleted messages.</span>
-          <svg aria-hidden="true"><use href="#arrow"/></svg>
-        </a></li>
-      </ul>
+          <p>I built a Telegram Business archive that keeps the original message when someone edits or deletes it.</p>
+          <a href="https://t.me/SaverYouRobot">Open in Telegram ↗</a>
+        </div>
+        <figure>
+          <a href="./sample.html">
+            <img src="./export.png" width="960" height="794" loading="lazy"
+              alt="A sample chat export. The meeting time changed from 21:00 to 21:30. Both versions appear in the edit history.">
+            <span>HTML export with test data <span aria-hidden="true">↗</span></span>
+          </a>
+        </figure>
+      </article>
+      <ul id="projectList"></ul>
     </section>
 
     <section id="stack" class="wrap split" aria-labelledby="tools">
@@ -87,14 +75,13 @@
     <section id="contact" class="wrap split" aria-labelledby="contactTitle">
       <h2 id="contactTitle">Contact</h2>
       <div class="contacts">
-        <a data-profile="email" href="mailto:gen0l@protonmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>gen0l@protonmail.com</a>
-        <a data-profile="telegram" href="https://t.me/payloadlol"><svg aria-hidden="true"><use href="#plane"/></svg>@payloadlol</a>
+        <a data-profile="email" href="mailto:gen0l@protonmail.com">gen0l@protonmail.com</a>
+        <a data-profile="telegram" href="https://t.me/payloadlol">@payloadlol</a>
       </div>
     </section>
   </main>
-
   <footer class="wrap">
-    <a class="brand" href="#top"><img src="./favicon.svg?v=lookout1" alt="" width="26" height="23">atlas<span>.</span></a>
+    <nav aria-label="Sections"><a href="#work">Projects</a><a href="#stack">Stack</a><a href="#activity">Activity</a><a href="#contact">Contact</a></nav>
     <a href="#top">Back to top ↑</a>
   </footer>
 </body>
