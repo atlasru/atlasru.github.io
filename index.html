@@ -3,157 +3,99 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#050505">
+  <meta name="theme-color" content="#0d0e14">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Atlas — independent developer. Building practical software around privacy, security, OSINT and curiosity.">
-  <title>atlas. — personal space</title>
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <!-- Refresh the asset versions when their contents change. GitHub Pages caches each URL separately. -->
-  <link rel="stylesheet" href="./styles.css?v=40e9e9e4032b">
-  <script src="./site.config.js?v=7ecf5adcd8d7" defer></script>
-  <script src="./app.js?v=b3fb3b03ae9f" defer></script>
+  <meta name="description" content="Yan (atlas) — software developer in Moscow. Projects in privacy, networking and open-source intelligence.">
+  <title>atlas. — Yan’s portfolio</title>
+  <link rel="icon" href="./favicon.svg?v=lookout1" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css?v=lookout1">
+  <script src="./site.config.js?v=lookout1" defer></script>
+  <script src="./app.js?v=lookout1" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="page-progress" id="pageProgress" aria-hidden="true"></div>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.16c-3.24.71-3.92-1.37-3.92-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.74-1.56-2.58-.3-5.3-1.3-5.3-5.76 0-1.27.46-2.31 1.2-3.13-.12-.29-.52-1.48.12-3.09 0 0 .98-.31 3.2 1.2a11 11 0 0 1 5.84 0c2.22-1.51 3.19-1.2 3.19-1.2.64 1.61.24 2.8.12 3.09.75.82 1.2 1.86 1.2 3.13 0 4.47-2.72 5.46-5.31 5.75.42.36.79 1.07.79 2.16v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/>
+    </symbol>
+    <symbol id="plane" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M21.87 2.8 2.3 10.36c-1.7.67-1.67 1.57-.29 2l5.02 1.57L18.67 6.6c.56-.34 1.07-.15.65.22l-9.43 8.52-.36 5.13c.52 0 .75-.23 1.04-.5l2.4-2.33 4.98 3.67c.92.5 1.58.24 1.81-.85l3.28-15.45c.34-1.35-.52-2-1.17-2.21Z"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></g>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+  </svg>
 
-  <header class="site-header" id="top">
-    <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="Atlas home">
-        <span class="brand-symbol" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
-        <span class="brand-name">atlas<span>.</span></span>
-      </a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#work">Work</a>
-        <a href="#stack">Stack</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="header-actions">
-        
-        <a class="header-link" href="https://github.com/atlasru" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-      </div>
+  <header class="wrap">
+    <a class="brand" href="#top" aria-label="Atlas home"><img src="./favicon.svg?v=lookout1" alt="" width="34" height="30">atlas<span>.</span></a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#stack">Stack</a>
+      <a href="#activity">Activity</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="location">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M10 5v5l3 2"/></svg>
+      Moscow <time id="clock">UTC+3</time>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero shell" aria-labelledby="heroTitle">
-      <div class="hero-kicker eyebrow"><span class="eyebrow-pulse"></span> YAN / ATLAS <span class="kicker-sep">—</span> SOFTWARE &amp; SECURITY</div>
-      <div class="hero-title-wrap">
-        <h1 class="hero-title" id="heroTitle">
-          <span class="title-line">I build software,</span>
-          <span class="title-line title-muted">explore systems,</span>
-          <span class="title-line">and follow <span class="selection-wrap"><button type="button" class="selected-word" id="heroWord" aria-label="Change highlighted word" title="Click to change the word">curiosity.</button><i class="corner corner-tl"></i><i class="corner corner-tr"></i><i class="corner corner-bl"></i><i class="corner corner-br"></i></span></span>
-        </h1>
+    <section id="about" aria-labelledby="intro">
+      <div class="sky" aria-hidden="true">
+        <div class="scene"><img src="./lookout.png" alt="" width="800" height="280" fetchpriority="high"></div>
       </div>
-      <div class="hero-bottom">
-        <p>Windows · Linux · Android<br>Security · OSINT · Networking</p>
-        <div class="hero-buttons">
-          <a class="pill pill-light" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <div class="hero-divider" aria-hidden="true"></div>
-    </section>
-
-    <section class="workbench-section shell" aria-label="Interactive project preview">
-      <div class="workbench" id="workbench">
-        <div class="wb-titlebar">
-          <div class="wb-titlebar-left"><span class="wb-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><strong>atlas / projects</strong></div>
-          <div class="wb-titlebar-right"><span class="wb-project-count" id="projectCount">6 PROJECTS</span></div>
-        </div>
-        <div class="wb-body">
-          <aside class="wb-sidebar" id="projectSidebar" aria-label="Choose a project" hidden>
-            <div class="wb-sidebar-top"><span>PROJECTS</span></div>
-            <div class="project-picker" id="projectPicker"></div>
-          </aside>
-          <div class="wb-viewport">
-            <div class="wb-toolbar">
-              <div class="wb-tabs"><span class="wb-tab-active" id="activeProjectBreadcrumb">SaverYou</span></div>
-            </div>
-            <div class="wb-canvas is-featured" id="wbCanvas" data-project="saveryou">
-              <div class="canvas-grid" aria-hidden="true"></div>
-              <div class="canvas-topline"><div><span class="tiny-status-dot" aria-hidden="true"></span> <span id="canvasKind">TELEGRAM BUSINESS / LIVE</span></div></div>
-              <div class="canvas-art" aria-hidden="true" id="canvasArt"><img src="./saveryou-archive.svg?v=3c2bd0dec1b0" alt="" width="720" height="360"></div>
-              <div class="canvas-info">
-                <div class="canvas-copy">
-                  <h2 id="canvasTitle">SaverYou</h2>
-                  <p id="canvasDescription">Archives Telegram Business messages and keeps a history of edits and deletions.</p>
-                  <div class="canvas-tags" id="canvasTags"><span class="canvas-tag">Python</span><span class="canvas-tag">PostgreSQL</span><span class="canvas-tag">Docker</span><span class="canvas-tag">Telegram Business API</span></div>
-                </div>
-                <a class="canvas-open" id="canvasOpen" href="https://t.me/SaverYouRobot" target="_blank" rel="noopener noreferrer" aria-label="Open SaverYou"><span>Open in Telegram</span><span aria-hidden="true">↗</span></a>
-              </div>
-              <div class="canvas-counter" id="canvasControls" hidden><button id="prevProject" aria-label="Previous project" type="button">←</button><span id="canvasCounter">01 / 06</span><button id="nextProject" aria-label="Next project" type="button">→</button></div>
-            </div>
-          </div>
+      <div class="wrap">
+        <h1 id="intro">Hey, I’m Yan<span>.</span></h1>
+        <p>I build tools for privacy, networking, and open-source intelligence.</p>
+        <div class="social">
+          <a data-profile="github" href="https://github.com/atlasru"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a data-profile="telegram" href="https://t.me/payloadlol"><svg aria-hidden="true"><use href="#plane"/></svg>Telegram</a>
+          <a data-profile="email" href="mailto:gen0l@protonmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>Email</a>
         </div>
       </div>
     </section>
 
-    <section class="section about-section shell" id="about" aria-labelledby="aboutTitle">
-      <div class="section-heading"><span class="section-eyebrow">01 / ABOUT</span></div>
-      <div class="about-layout">
-        <div class="about-title-col">
-          <h2 class="section-large-title" id="aboutTitle">About <span class="text-muted">me.</span></h2>
-          <div class="clock-card" aria-label="Current time in Moscow" role="group">
-            <div class="clock-head"><span class="clock-city"><span class="clock-live-dot" aria-hidden="true"></span> MOSCOW</span><span class="clock-zone">UTC+03:00</span></div>
-            <div class="clock-time" aria-live="off"><time id="moscowTime" datetime="">--:--</time><span id="moscowSeconds">--</span></div>
-            <div class="clock-date" id="moscowDate">MOSCOW LOCAL TIME</div>
-          </div>
-        </div>
-        <div class="about-text-col">
-          <p class="about-lead">I'm Yan. I develop software focused on security, privacy and OSINT.</p>
-          <div class="fact-list">
-            <div><span>PLATFORMS</span><p>Windows / Linux / Android / Web</p></div>
-            <div><span>PROJECTS</span><p><a class="about-featured-link" href="#saveryou">SaverYou</a> / LinkScope / dot. / Prism</p></div>
-          </div>
-          <div class="about-socials"><a href="https://github.com/atlasru" target="_blank" rel="noopener noreferrer">github ↗</a><a href="https://t.me/payloadlol" target="_blank" rel="noopener noreferrer">telegram ↗</a><a href="mailto:gen0l@protonmail.com">email ↗</a></div>
-        </div>
+    <section id="work" class="wrap" aria-labelledby="projects">
+      <div class="section-head">
+        <h2 id="projects">Selected work</h2>
+        <a class="more" href="https://github.com/atlasru?tab=repositories">All repositories <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
+      <ul id="projectList">
+        <li id="saveryou"><a class="project" href="https://t.me/SaverYouRobot">
+          <span class="icon archive" aria-hidden="true"></span>
+          <h3>SaverYou</h3>
+          <span>Archives Telegram Business chats, including edits and deleted messages.</span>
+          <svg aria-hidden="true"><use href="#arrow"/></svg>
+        </a></li>
+      </ul>
     </section>
 
-    <section class="section work-section shell" id="work" aria-labelledby="workTitle">
-      <div class="section-heading"><span class="section-eyebrow">02 / WORK</span></div>
-      <div class="section-header-line"><h2 class="section-large-title" id="workTitle">Selected <span class="text-muted">work.</span></h2></div>
-      <article class="featured-work" id="saveryou" aria-labelledby="saveryouTitle">
-        <div class="featured-copy">
-          <p class="featured-kicker">TELEGRAM BUSINESS</p>
-          <h3 id="saveryouTitle">SaverYou</h3>
-          <p class="featured-description">Archives messages from Telegram Business chats and keeps a history of edits and deletions.</p>
-          <ul class="featured-features">
-            <li>HTML conversation export</li>
-            <li>Admin dashboard</li>
-            <li>Subscriptions via Telegram Stars</li>
-          </ul>
-          <ul class="featured-stack" aria-label="Technology stack">
-            <li>Python</li><li>PostgreSQL</li><li>Docker</li><li>Telegram Business API</li>
-          </ul>
-          <a class="pill featured-link" href="https://t.me/SaverYouRobot" target="_blank" rel="noopener noreferrer">Open in Telegram <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="featured-art" aria-hidden="true"><img src="./saveryou-archive.svg?v=3c2bd0dec1b0" alt="" width="720" height="360" loading="lazy"></div>
-      </article>
-      <div class="work-list" id="workList"></div>
-      <a class="text-link more-repos" href="https://github.com/atlasru?tab=repositories" target="_blank" rel="noopener noreferrer">Explore everything on GitHub <span aria-hidden="true">↗</span></a>
+    <section id="stack" class="wrap split" aria-labelledby="tools">
+      <h2 id="tools">Stack</h2>
+      <dl id="groups"><dt>Platforms</dt><dd>Windows, Linux, Android, Web</dd></dl>
     </section>
 
-    <section class="section stack-section shell" id="stack" aria-labelledby="stackTitle">
-      <div class="section-heading"><span class="section-eyebrow">03 / STACK</span></div>
-      <div class="stack-layout">
-        <div><h2 class="section-large-title" id="stackTitle">My <span class="text-muted">stack.</span></h2></div>
-        <div class="stack-categories" id="stackCategories"></div>
+    <section id="activity" class="wrap split" aria-labelledby="events">
+      <h2 id="events">GitHub activity</h2>
+      <div id="feed"><a data-profile="github" href="https://github.com/atlasru">View activity on GitHub ↗</a></div>
+    </section>
+
+    <section id="contact" class="wrap split" aria-labelledby="contactTitle">
+      <h2 id="contactTitle">Contact</h2>
+      <div class="contacts">
+        <a data-profile="email" href="mailto:gen0l@protonmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>gen0l@protonmail.com</a>
+        <a data-profile="telegram" href="https://t.me/payloadlol"><svg aria-hidden="true"><use href="#plane"/></svg>@payloadlol</a>
       </div>
-    </section>
-
-    <section class="section activity-section shell" aria-labelledby="activityTitle">
-      <div class="section-heading"><span class="section-eyebrow">04 / ACTIVITY</span></div>
-      <div class="activity-layout"><div><h2 class="section-large-title" id="activityTitle">GitHub <span class="text-muted">activity.</span></h2></div><div class="activity-feed" id="activityFeed" aria-live="polite"><div class="activity-placeholder"><span class="activity-circle"></span> Loading public activity…</div></div></div>
-    </section>
-
-    <section class="section contact-section shell" id="contact" aria-labelledby="contactTitle">
-      <div class="section-heading"><span class="section-eyebrow">05 / CONTACT</span></div>
-      <div class="contact-layout"><div><h2 class="contact-title" id="contactTitle">Let's <span>talk.</span></h2></div><div class="contact-links"><a class="pill pill-light" href="https://t.me/payloadlol" target="_blank" rel="noopener noreferrer">Message on Telegram <span aria-hidden="true">↗</span></a><a class="pill pill-outline" href="mailto:gen0l@protonmail.com">Send an email <span aria-hidden="true">↗</span></a></div></div>
     </section>
   </main>
 
-  <footer class="footer shell"><a class="footer-brand" href="#top">atlas<span>.</span></a><a href="#top">Back to top ↑</a></footer>
+  <footer class="wrap">
+    <a class="brand" href="#top"><img src="./favicon.svg?v=lookout1" alt="" width="26" height="23">atlas<span>.</span></a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 </body>
 </html>

@@ -1,7 +1,6 @@
 // Editable content. No build step required.
 window.ATLAS_SITE = {
   profile: {
-    name: 'Yan / Atlas',
     github: 'atlasru',
     telegram: 'https://t.me/payloadlol',
     email: 'gen0l@protonmail.com'
@@ -10,80 +9,57 @@ window.ATLAS_SITE = {
     {
       name: 'SaverYou',
       slug: 'saveryou',
-      kind: 'TELEGRAM BUSINESS / LIVE',
-      category: 'Telegram Business archiving',
-      description: 'Archives Telegram Business messages and keeps a history of edits and deletions.',
+      description: 'Archives Telegram Business chats, including edits and deleted messages.',
       stack: ['Python', 'PostgreSQL', 'Docker', 'Telegram Business API'],
-      year: '2026',
-      accent: '#9fbfff',
       art: 'archive',
+      features: ['HTML export', 'Admin dashboard', 'Telegram Stars subscriptions'],
       linkLabel: 'Open in Telegram',
       url: 'https://t.me/SaverYouRobot'
     },
     {
       name: 'LinkScope',
       slug: 'linkscope',
-      kind: 'OSINT / INVESTIGATION',
-      category: 'Local-first OSINT workspace',
-      description: 'A local-first desktop workspace for link analysis, investigation, and large relationship graphs.',
+      description: 'A desktop workspace for mapping connections in OSINT investigations.',
       stack: ['Rust', 'Tauri', 'TypeScript'],
-      year: '2026',
-      accent: '#b0a3ff',
       art: 'network',
       url: 'https://github.com/atlasru/linkscope'
     },
     {
       name: 'dot.',
       slug: 'dot',
-      kind: 'PRIVACY / NETWORKING',
-      category: 'Cross-platform VPN client',
-      description: 'Android and Windows VPN client built around Xray-core with a clean, AMOLED-first interface.',
+      description: 'A VPN client for Android and Windows built around Xray-core.',
       stack: ['Kotlin', 'Jetpack Compose', 'Xray-core'],
-      year: '2026',
-      accent: '#9fe9db',
       art: 'route',
       url: 'https://github.com/atlasru/dot'
     },
     {
       name: 'Prism',
       slug: 'prism',
-      kind: 'GAMING / CLIENT',
-      category: 'Custom DDNet client',
-      description: 'A Windows DDNet client with custom visuals, quality-of-life features and a distinct interface.',
+      description: 'A Windows client for DDNet with custom visuals and interface tweaks.',
       stack: ['C++', 'DDNet', 'Windows'],
-      year: '2026',
-      accent: '#e1afff',
       art: 'prism',
       url: 'https://github.com/atlasru/prism'
     },
     {
       name: 'SpectraScan',
       slug: 'spectrascan',
-      kind: 'VISION / ANDROID',
-      category: 'On-device computer vision',
-      description: 'Offline Android scanner and real-time target tracker powered by on-device computer vision.',
+      description: 'Detects and tracks objects on Android without sending camera footage to a server.',
       stack: ['Kotlin', 'ONNX', 'CameraX'],
-      year: '2026',
-      accent: '#8ebcff',
       art: 'target',
       url: 'https://github.com/atlasru/SpectraScan'
     },
     {
       name: 'HAU',
       slug: 'hau',
-      kind: 'P2P / MESSAGING',
-      category: 'Decentralized messaging',
-      description: 'A peer-to-peer messenger experiment based on Tox for identity and direct communication.',
+      description: 'An experimental messenger that connects peers directly over Tox.',
       stack: ['C++', 'Qt/QML', 'Tox'],
-      year: '2026',
-      accent: '#ffc49e',
       art: 'peers',
       url: 'https://github.com/atlasru/hau'
     }
   ],
   stackGroups: [
-    { label: 'LANGUAGES', items: ['Python', 'Rust', 'Kotlin', 'C++', 'TypeScript'] },
-    { label: 'FRAMEWORKS', items: ['Tauri', 'Qt / QML', 'Jetpack Compose', 'React', 'FastAPI'] },
-    { label: 'SYSTEMS & TOOLS', items: ['Git', 'Linux', 'Android', 'Xray-core', 'ONNX', 'Docker', 'PostgreSQL', 'Telegram Business API'] }
+    { label: 'Languages', items: ['Python', 'Rust', 'Kotlin', 'C++', 'TypeScript'] },
+    { label: 'Frameworks', items: ['Tauri', 'Qt / QML', 'Jetpack Compose', 'React', 'FastAPI'] },
+    { label: 'Systems & tools', items: ['Git', 'Linux', 'Android', 'Xray-core', 'ONNX', 'Docker', 'PostgreSQL', 'Telegram Business API'] }
   ]
 };
