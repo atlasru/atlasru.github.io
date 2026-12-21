@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>SaverYou · Тестовый диалог</title>
+  <style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; color: #eee9f8;
+          background: #111018; }
+  * { box-sizing: border-box; }
+  body { width: min(100% - 2rem, 56rem); margin: 2rem auto; overflow-wrap: anywhere; }
+  header { margin-bottom: 1.75rem; }
+  h1 { font-size: clamp(1.45rem, 4vw, 2.15rem); margin: .4rem 0; }
+  small, time, .meta { color: #cbc1d9; }
+  main { display: flex; flex-direction: column; gap: .6rem; }
+  h2 { align-self: center; font-size: .95rem; padding: .35rem .8rem; margin: 1rem 0 .15rem;
+       background: #262137; border-radius: 1.2rem; }
+  article { width: fit-content; max-width: min(84%, 42rem); padding: .6rem .85rem;
+            border-radius: 1rem; background: #252235; }
+  article.incoming { align-self: flex-start; border-top-left-radius: .25rem; }
+  article.outgoing { align-self: flex-end; border-top-right-radius: .25rem;
+                     background: #362451; }
+  .bubble-header { display: flex; flex-wrap: wrap; gap: .2rem .75rem; margin-bottom: .25rem; }
+  .bubble-header b { color: #edcaff; }
+  .message-text { margin: .3rem 0; white-space: pre-wrap; }
+  .meta { font-size: .85rem; margin: .35rem 0; }
+  .deleted { color: #ffb0bc; }
+  .edited { color: #ffdd90; }
+  details { margin-top: .5rem; }
+  summary { cursor: pointer; color: #edcaff; }
+  .revision { border-inline-start: .16rem solid #9475b6; margin: .5rem 0;
+              padding-inline-start: .6rem; }
+  @media (max-width: 34rem) { body { width: calc(100% - 1rem); margin: 1rem auto; }
+                             article { max-width: 92%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <small>SaverYou</small>
+    <h1 dir="auto">Тестовый диалог</h1>
+    <p class="meta">Архив личного диалога · Europe/Moscow. Медиафайлы в архиве не хранятся.</p>
+  </header>
+  <main>
+    <h2>12.08.2026</h2>
+    <article class="incoming" id="edit">
+      <div class="bubble-header"><b dir="auto">Мира</b><time datetime="2026-08-12T20:04:00+03:00">20:04:00</time></div>
+      <p class="message-text" dir="auto">Встречаемся у причала в 21:30.</p>
+      <p class="meta">Получено архивом: <time datetime="2026-08-12T20:04:01+03:00">20:04:01</time></p>
+      <p class="meta edited">Изменено: <time datetime="2026-08-12T20:06:14+03:00">20:06:14</time></p>
+      <details open>
+        <summary>История изменений</summary>
+        <div class="revision">
+          <time datetime="2026-08-12T20:04:00+03:00">20:04:00</time>
+          <p class="message-text" dir="auto">Встречаемся у причала в 21:00.</p>
+        </div>
+      </details>
+    </article>
+    <article class="outgoing">
+      <div class="bubble-header"><b dir="auto">Лев</b><time datetime="2026-08-12T20:07:03+03:00">20:07:03</time></div>
+      <p class="message-text" dir="auto">Хорошо, до встречи!</p>
+      <p class="meta">Получено архивом: <time datetime="2026-08-12T20:07:04+03:00">20:07:04</time></p>
+    </article>
+  </main>
+</body>
+</html>

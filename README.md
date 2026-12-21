@@ -1,34 +1,11 @@
-# atlas. — redesign concept
+# atlas.is-a.dev
 
-Local, standalone prototype inspired by Spline's restrained typography and interface style, with the compact personal-site feel of a bio page.
+A static personal site. Open `index.html` directly or serve the folder on GitHub Pages.
 
-## Run
+- `site.config.js` contains links, projects and the stack. The first feature uses the `saveryou` slug. Keep its HTML fallback and the contact links in sync when changing them.
+- `lookout.png` and `portrait.png` are independent pixel compositions. The portrait illustration is selected up to 640 CSS pixels. Both work without scripts.
+- `lake.js` draws a transparent overlay for reflections and window light. It stops outside the viewport, in background tabs and with reduced motion.
+- `sample.html` uses the markup and styles of a SaverYou HTML export with a fictional conversation. `export.png` is a browser screenshot of the message area with the edit history expanded.
+- `app.js` renders project rows and the Moscow clock. Public GitHub events are optional. If the API is unavailable, the activity section links to the profile.
 
-1. Unzip the archive.
-2. Double-click **index.html**. Open in Chrome, Firefox, or Edge.
-
-No npm, server, build step, or dependencies required.
-
-## Files
-
-- `index.html` — page structure.
-- `styles.css` — design and responsive layout.
-- `site.config.js` — project data, descriptions, links, stacks. **Edit this file to update projects.**
-- `app.js` — project switcher, SVG artwork, animated highlighted word, live Moscow clock, scroll reveal, public GitHub events.
-- `favicon.svg` — icon.
-
-## Notes
-
-- Everything except the live GitHub public activity works **offline**, including the Moscow clock (Europe/Moscow time zone, with seconds and date).
-- Live activity fetches public GitHub events only when internet access is available; it displays a fallback link otherwise.
-- SVG artwork in the interactive preview is procedural and local, not actual product screenshots.
-- All existing public project descriptions and contact URLs came from `atlasru/atlasru.github.io`'s published `site.config.js` as of October 2026; descriptions are paraphrased for this design.
-- Motion respects OS/browser **Reduce motion** preference.
-- Prototype only. Your existing site or GitHub repo was **not modified**.
-
-## Revision notes (v2)
-
-- Replaced decorative `a.` card with actual Moscow time and date.
-- Removed repetitive copy and unnecessary labels in header, hero, project switcher, about and footer.
-- Replaced misaligned decorative diamond icons with aligned project numbers.
-- Simplified mobile project preview controls; project tabs remain functional.
+Refresh asset query strings when changing cached files.
