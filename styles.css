@@ -59,11 +59,17 @@ h1,h2,h3 { font-weight: 510 }
 h1 { font-size: clamp(42px, 4.7vw, 73px); letter-spacing: -.052em; line-height: 1.065; text-wrap: balance; max-width: 10.1em }
 .intro p { margin-top: 26px; font-size: clamp(17px, 1.35vw, 21px); letter-spacing: -.024em; line-height: 1.46; max-width: 21em; text-wrap: pretty; color: var(--muted) }
 .terrain { min-width: 0; width: 100%; margin: 0; position: relative }
+.terrain:not(.ready) { background: white url(./alpine.webp) center / contain no-repeat }
+.terrain:not(.ready) canvas { opacity: 0 }
+.terrain:not(.ready) figcaption { visibility: hidden }
 #relief {
-  display: block; width: 100%; height: auto; aspect-ratio: 720/500;
+  display: block; width: 100%; height: auto; aspect-ratio: 720/550;
   cursor: grab; touch-action: pan-y pinch-zoom; user-select: none; -webkit-user-select: none;
+  mask-image: linear-gradient(black 92%, transparent);
 }
 #relief.dragging { cursor: grabbing }
+.terrain.still figcaption { display: none }
+.terrain.still #relief { cursor: auto; touch-action: auto }
 .terrain figcaption {
   position: absolute; top: 100%; inset-inline: 0; display: flex; justify-content: center;
   align-items: center; min-height: 40px; font-size: 13px; color: var(--muted);
@@ -117,6 +123,14 @@ article p { margin-top: 10px; max-width: 50ch; color: var(--muted); line-height:
 .stories p { max-width: 47ch }
 .split { display: grid; grid-template-columns: 1fr 2fr; gap: var(--gap); border-top: 1px solid var(--line); padding-top: 44px }
 .split > div { max-width: 750px; min-width: 0 }
+.hardware { list-style: none; margin: -18px 0 0; padding: 0; max-width: 750px }
+.hardware li { display: flex; align-items: center; gap: clamp(24px, 4vw, 64px); padding-block: 14px }
+.hardware li + li { border-top: 1px solid var(--line) }
+.hardware img { width: clamp(96px, 11vw, 150px); margin-block: -10px }
+.hardware li:last-child img { transform: scale(.79) }
+.hardware div > span { color: var(--muted); font-size: 14px }
+.hardware h3 { margin-top: 5px }
+.soon::before { content: "·"; padding-inline: .35em .55em }
 .split p { font-size: clamp(24px,2.38vw,36px); letter-spacing: -.037em; line-height: 1.29; margin-bottom: 48px; text-wrap: pretty }
 summary { list-style: none; font-weight: 500; cursor: pointer; padding: 20px 0 }
 summary::-webkit-details-marker { display: none }
@@ -160,6 +174,12 @@ dialog .demo { margin-top: 0 }
   header { display: flex; height: 68px }
   header > .outside { display: none }
   nav { gap: 18px }
+  header nav { gap: clamp(10px, 3vw, 18px); font-size: clamp(12px, 3.45vw, 14px) }
+  .hardware { margin-top: -6px }
+  .hardware li { gap: 4.5vw }
+  .hardware img { width: min(25vw, 134px) }
+  .hardware h3 { font-size: clamp(17px, 4.65vw, 22px) }
+  .hardware div > span { font-size: 13px }
   .wordmark { font-size: 23px; gap: 5px }
   .wordmark img { width: 28px }
   .intro { display: flex; flex-direction: column; align-items: start; padding: 50px 0 40px; gap: 26px }
@@ -185,7 +205,9 @@ dialog .demo { margin-top: 0 }
   dialog nav { gap: 10px 16px }
 }
 @media (max-width: 370px) {
-  header nav { gap: 12px; font-size: 13px }
+  header nav { gap: 9px; font-size: 12px }
+  .wordmark { font-size: 20px; gap: 3px }
+  .wordmark img { width: 21px }
   h2 { font-size: 20px }
   .section-head a { font-size: 12px }
 }

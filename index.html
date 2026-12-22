@@ -8,15 +8,15 @@
   <title>atlas — Yan, software engineer</title>
   <link rel="icon" type="image/svg+xml" href="./mark.svg">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="./inter.woff2">
-  <link rel="stylesheet" href="./styles.css?v=edition3">
-  <script src="./relief.js?v=2" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=alpine1">
+  <script src="./alpine.js" defer></script>
   <script src="./app.js?v=edition1" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#work">Skip to projects</a>
   <header class="shell">
     <a class="wordmark" href="#top"><img src="./mark.svg" alt="" width="34" height="30">atlas</a>
-    <nav aria-label="Main"><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Main"><a href="#work">Projects</a><a href="#about">About</a><a href="#devices">Devices</a><a href="#contact">Contact</a></nav>
     <a class="outside" href="https://github.com/atlasru">GitHub</a>
   </header>
   <main class="shell">
@@ -26,8 +26,8 @@
         <p>I build tools for private communication, networking and local data analysis.</p>
       </div>
       <figure class="terrain">
-        <canvas id="relief" width="720" height="500" tabindex="0" role="group"
-          aria-label="Interactive mountain relief" aria-describedby="rotation-help"
+        <canvas id="relief" width="720" height="550" tabindex="0" role="group"
+          aria-label="A floating mountain with an alpine lake and a waterfall. Drag to turn the landscape." aria-describedby="rotation-help"
           aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Home"></canvas>
         <figcaption>
           <span id="rotation-help"><span aria-hidden="true">↔</span> Drag to rotate<span class="keys"> or use the arrow keys. Press Home to reset.</span></span>
@@ -105,6 +105,23 @@
         </details>
         <details id="activity"><summary>Recent work on GitHub</summary><div id="feed"><a class="outside" href="https://github.com/atlasru">GitHub activity</a></div></details>
       </div>
+    </section>
+    <section class="split" id="devices" aria-labelledby="devices-heading">
+      <h2 id="devices-heading">Devices</h2>
+      <ul class="hardware">
+        <li>
+          <img width="460" height="460" loading="lazy" src="./legion.webp" alt="">
+          <div><span>Main <span class="soon">Coming soon</span></span><h3>Lenovo Legion Y7000X</h3></div>
+        </li>
+        <li>
+          <img width="460" height="460" loading="lazy" src="./matebook.webp" alt="">
+          <div><span>Secondary</span><h3>Huawei MateBook D14</h3></div>
+        </li>
+        <li>
+          <img width="460" height="460" loading="lazy" src="./phone-3.webp" alt="">
+          <div><span>Mobile</span><h3>Nothing Phone (3)</h3></div>
+        </li>
+      </ul>
     </section>
     <section class="split" id="contact">
       <h2>Contact</h2>
