@@ -59,7 +59,7 @@ h1,h2,h3 { font-weight: 510 }
 h1 { font-size: clamp(42px, 4.7vw, 73px); letter-spacing: -.052em; line-height: 1.065; text-wrap: balance; max-width: 10.1em }
 .intro p { margin-top: 26px; font-size: clamp(17px, 1.35vw, 21px); letter-spacing: -.024em; line-height: 1.46; max-width: 21em; text-wrap: pretty; color: var(--muted) }
 .terrain { min-width: 0; width: 100%; margin: 0; position: relative }
-.terrain:not(.ready) { background: white url(./alpine.webp) center / contain no-repeat }
+.terrain:not(.ready) { background: white url(./alpine.webp?v=2) center / contain no-repeat }
 .terrain:not(.ready) canvas { opacity: 0 }
 .terrain:not(.ready) figcaption { visibility: hidden }
 #relief {
