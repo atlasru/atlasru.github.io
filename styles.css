@@ -58,7 +58,20 @@ header > .outside { justify-self: end }
 h1,h2,h3 { font-weight: 510 }
 h1 { font-size: clamp(42px, 4.7vw, 73px); letter-spacing: -.052em; line-height: 1.065; text-wrap: balance; max-width: 10.1em }
 .intro p { margin-top: 26px; font-size: clamp(17px, 1.35vw, 21px); letter-spacing: -.024em; line-height: 1.46; max-width: 21em; text-wrap: pretty; color: var(--muted) }
-#relief { width: 100%; display: block; height: auto }
+.terrain { min-width: 0; width: 100%; margin: 0; position: relative }
+#relief {
+  display: block; width: 100%; height: auto; aspect-ratio: 720/500;
+  cursor: grab; touch-action: pan-y pinch-zoom; user-select: none; -webkit-user-select: none;
+}
+#relief.dragging { cursor: grabbing }
+.terrain figcaption {
+  position: absolute; top: 100%; inset-inline: 0; display: flex; justify-content: center;
+  align-items: center; min-height: 40px; font-size: 13px; color: var(--muted);
+}
+.terrain [aria-hidden] { margin-right: 5px }
+.terrain .keys { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden }
+.terrain .reset { padding: 10px 0 10px 16px; text-decoration: underline; text-underline-offset: .24em }
+.terrain .reset:hover { color: var(--ink) }
 h2 { font-size: clamp(24px, 2vw, 32px); line-height: 1.18; letter-spacing: -.04em }
 .section-head { margin-bottom: 26px }
 .editions { display: grid; grid-template-columns: repeat(12,1fr); gap: clamp(48px,5.5vw,84px) var(--gap) }
@@ -162,7 +175,8 @@ dialog .demo { margin-top: 0 }
   .intro { display: flex; flex-direction: column; align-items: start; padding: 50px 0 40px; gap: 26px }
   h1 { font-size: clamp(36px, 9.6vw, 56px); max-width: 11em }
   .intro p { max-width: 23em; margin-top: 18px; font-size: 16px }
-  #relief { width: min(100%, 430px); align-self: center }
+  .terrain { width: min(100%, 430px); align-self: center }
+  .intro { padding-bottom: 76px }
   .section-head { margin-bottom: 20px }
   h2 { font-size: 22px }
   .section-head a { font-size: 13px }

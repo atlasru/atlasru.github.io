@@ -8,8 +8,8 @@
   <title>atlas — Yan, software engineer</title>
   <link rel="icon" type="image/svg+xml" href="./mark.svg">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="./inter.woff2">
-  <link rel="stylesheet" href="./styles.css?v=edition1">
-  <script src="./relief.js" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=edition2">
+  <script src="./relief.js?v=2" defer></script>
   <script src="./app.js?v=edition1" defer></script>
 </head>
 <body id="top">
@@ -25,7 +25,15 @@
         <h1 id="name">I’m Yan, the engineer behind atlas.</h1>
         <p>I build tools for private communication, networking and local data analysis.</p>
       </div>
-      <canvas id="relief" width="2160" height="1500" role="img" aria-label="An imaginary mountain range drawn in fine black contour lines"></canvas>
+      <figure class="terrain">
+        <canvas id="relief" width="720" height="500" tabindex="0" role="group"
+          aria-label="Interactive mountain relief" aria-describedby="rotation-help"
+          aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Home"></canvas>
+        <figcaption>
+          <span id="rotation-help"><span aria-hidden="true">↔</span> Drag to rotate<span class="keys"> or use the arrow keys. Press Home to reset.</span></span>
+          <button type="button" class="reset" hidden>Reset view</button>
+        </figcaption>
+      </figure>
     </section>
 
     <section id="work" aria-labelledby="selected">
