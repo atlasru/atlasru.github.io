@@ -8,7 +8,7 @@
   <title>atlas — Yan, software engineer</title>
   <link rel="icon" type="image/svg+xml" href="./mark.svg">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="./inter.woff2">
-  <link rel="stylesheet" href="./styles.css?v=edition2">
+  <link rel="stylesheet" href="./styles.css?v=edition3">
   <script src="./relief.js?v=2" defer></script>
   <script src="./app.js?v=edition1" defer></script>
 </head>
@@ -42,9 +42,9 @@
         <a class="outside" href="https://github.com/atlasru?tab=repositories">All repositories</a>
       </div>
       <div class="editions">
-        <article class="wide" id="saveryou">
-          <button type="button" class="plate archive" aria-label="Inspect the SaverYou export">
-            <img src="./export.png" width="960" height="794" alt="The meeting time in a sample chat changes from 21:00 to 21:30. Both versions appear in the export.">
+        <article id="saveryou">
+          <button type="button" class="plate" aria-label="Inspect the SaverYou export">
+            <img src="./export.png?v=3" width="1040" height="800" alt="The meeting time in a sample chat changes from 21:00 to 21:30. Both versions appear in the export.">
           </button>
           <h3><a class="outside" href="https://t.me/SaverYouRobot">SaverYou</a></h3>
           <p>I built a Telegram Business archive that keeps the original message when someone edits or deletes it.</p>
@@ -52,28 +52,28 @@
           <template>HTML export with fictional messages. Expand the edit history in the sample to compare the two meeting times.</template>
         </article>
         <article id="dot">
-          <button type="button" class="plate connection" aria-label="Inspect the dot. desktop interface">
-            <img src="./dot.png" width="1470" height="1020" alt="The dot. desktop connection panel showing a sample node in Frankfurt.">
+          <button type="button" class="plate" aria-label="Inspect the dot. desktop interface">
+            <img src="./dot.png?v=3" width="1365" height="1050" alt="The dot. desktop connection panel showing a sample node in Frankfurt.">
           </button>
           <h3><a class="outside" href="https://github.com/atlasru/dot">dot.</a></h3>
           <p>A VPN client for Android and Windows. Browse nodes on a map or sort them by latency.</p>
           <template>Windows connection view rendered from the desktop app. The selected node, connection and traffic values are test data.</template>
         </article>
         <article id="linkscope">
-          <button type="button" class="plate network" aria-label="Inspect the graph in LinkScope">
-            <img src="./graph.png" width="1128" height="864" loading="lazy" alt="Graph connecting the six atlas projects to their platforms, languages and frameworks.">
+          <button type="button" class="plate" aria-label="Inspect the graph in LinkScope">
+            <img src="./graph.png?v=3" width="1144" height="880" loading="lazy" alt="Graph connecting the six atlas projects to their platforms, languages and frameworks.">
           </button>
           <h3><a class="outside" href="https://github.com/atlasru/linkscope">LinkScope</a></h3>
           <p>A local graph editor for investigations. Link people, records and sources in a single workspace.</p>
           <template>LinkScope’s graph renderer showing this site’s projects and the technologies they share. Select the repository to explore the editor.</template>
         </article>
-        <article class="wide" id="hau">
-          <button type="button" class="plate identity" aria-label="Inspect the HAU profile">
-            <img src="./hau.png" width="1520" height="1120" loading="lazy" alt="An offline test profile in HAU with a placeholder Tox ID.">
+        <article id="deskmate">
+          <button type="button" class="plate" aria-label="Inspect DeskMate’s appearance settings">
+            <img src="./deskmate.png" width="1326" height="1020" loading="lazy" alt="DeskMate’s blue mascot beside the controls for its name, size and color.">
           </button>
-          <h3><a class="outside" href="https://github.com/atlasru/hau">HAU</a></h3>
-          <p>An early desktop client for Tox. Create a local identity, reopen it and copy its ID. Messaging is still in development.</p>
-          <template>Profile view rendered from HAU’s Qt interface. This is a local test profile with an all-zero placeholder ID.</template>
+          <h3><a class="outside" href="https://github.com/atlasru/deskmate">DeskMate</a></h3>
+          <p>A desktop companion for local and cloud AI models. Click the mascot to ask a quick question or double-click to open a full chat.</p>
+          <template>DeskMate’s appearance settings and desktop mascot, rendered offline without connecting to an AI provider.</template>
         </article>
       </div>
     </section>
@@ -110,6 +110,7 @@
       <h2>Contact</h2>
       <div>
         <a class="email" href="mailto:gen0l@protonmail.com">gen0l@protonmail.com</a>
+        <div class="fallback">If I don’t reply, email GPT dot at <a href="mailto:writedot@dotmail.com">writedot@dotmail.com</a>.</div>
         <nav aria-label="Social"><a class="outside" href="https://t.me/payloadlol">Telegram</a><a class="outside" href="https://github.com/atlasru">GitHub</a></nav>
       </div>
     </section>

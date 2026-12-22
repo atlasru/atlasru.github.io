@@ -74,21 +74,19 @@ h1 { font-size: clamp(42px, 4.7vw, 73px); letter-spacing: -.052em; line-height: 
 .terrain .reset:hover { color: var(--ink) }
 h2 { font-size: clamp(24px, 2vw, 32px); line-height: 1.18; letter-spacing: -.04em }
 .section-head { margin-bottom: 26px }
-.editions { display: grid; grid-template-columns: repeat(12,1fr); gap: clamp(48px,5.5vw,84px) var(--gap) }
-.editions article { grid-column: span 5; min-width: 0 }
-.editions .wide { grid-column: span 7 }
+.editions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(48px,5.5vw,84px) var(--gap) }
+.editions article { min-width: 0 }
 .plate {
-  --base: #e3e1ec;
   position: relative;
   width: 100%;
-  height: min(33.5vw, 512px);
+  aspect-ratio: 3 / 2;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
   isolation: isolate;
   border-radius: 7px;
-  background: var(--base);
+  background: #d7d2e3 url(./archive.webp) center / 100% 100%;
   cursor: zoom-in;
 }
 .plate::after {
@@ -102,19 +100,11 @@ h2 { font-size: clamp(24px, 2vw, 32px); line-height: 1.18; letter-spacing: -.04e
   background: linear-gradient(black,black) center / 12px 1.5px no-repeat,
     linear-gradient(black,black) center / 1.5px 12px no-repeat, #fffe;
 }
-.plate.archive { background: #d7d2e3 url(./archive.webp) center / 100% 100% }
 .plate img {
-  width: auto;
-  max-height: 77%;
+  width: 67%;
   border-radius: 7px;
   box-shadow: 0 1px 3px #0001, 0 7px 12px -4px #0002, 0 32px 46px -14px #15122359;
 }
-.plate.connection { background: #000 }
-.plate.network { background: #16191d }
-.plate.connection img, .plate.network img { max-height: none; max-width: none; flex: none; box-shadow: none }
-.plate.connection img { position: absolute; width: 215%; left: -78.3%; top: 50%; translate: 0 -40%; mask-image: linear-gradient(black 66%,transparent 68%) }
-.plate.network img { width: 98% }
-.plate.identity { background: #cedae5 url(./identity.webp) center / 100% 100% }
 h3 { font-size: clamp(22px, 1.9vw, 28px); letter-spacing: -.038em; line-height: 1.2 }
 h3 .outside::after { width: .56em; height: .56em; vertical-align: .08em }
 .editions h3 { margin-top: 22px }
@@ -139,6 +129,8 @@ dt, #feed time { color: var(--muted) }
 #feed time { white-space: nowrap; font-size: 14px }
 #feed { padding-bottom: 15px }
 .email { font-size: clamp(24px,3.8vw,60px); line-height: 1.2; letter-spacing: -.048em; font-weight: 480 }
+.fallback { margin-top: 14px; color: var(--muted); text-wrap: pretty }
+.fallback a { color: var(--ink); text-decoration: underline; text-underline-offset: .2em }
 #contact nav { margin-top: 22px }
 footer { margin-top: var(--space); border-top: 1px solid var(--line); padding-block: 22px; color: var(--muted) }
 time { font-variant-numeric: tabular-nums }
@@ -159,10 +151,8 @@ dialog .demo { margin-top: 0 }
   .plate:hover img { transform: scale(1.035) }
 }
 @media (max-width: 940px) {
-  .plate.connection img { translate: 0 -42% }
   h1 { font-size: 4.8vw }
-  .editions article, .editions .wide { grid-column: span 6 }
-  .plate { height: 35vw }
+  .plate::after { width: 26px; height: 26px; right: 10px; bottom: 10px }
   .intro p { max-width: 18em }
 }
 @media (max-width: 720px) {
@@ -181,7 +171,6 @@ dialog .demo { margin-top: 0 }
   h2 { font-size: 22px }
   .section-head a { font-size: 13px }
   .editions, .stories, .split { display: flex; flex-direction: column }
-  .plate { height: auto; aspect-ratio: 1.3 }
   .plate img { border-radius: 4px }
   .editions h3 { margin-top: 17px }
   article p { font-size: 15px }
