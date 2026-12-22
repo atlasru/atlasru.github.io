@@ -1,34 +1,19 @@
-# atlas. — redesign concept
+# atlas
 
-Local, standalone prototype inspired by Spline's restrained typography and interface style, with the compact personal-site feel of a bio page.
+Yan’s personal site, published as static files. Open `index.html` directly or serve this directory. No build step is required.
 
-## Run
+## Editing
 
-1. Unzip the archive.
-2. Double-click **index.html**. Open in Chrome, Firefox, or Edge.
+Edit the projects, text and destination links directly in `index.html`. Each product figure opens a full screenshot with a caption from the adjacent `template`. The current page does not load the old `site.config.js`. Update asset version strings when publishing cached files.
 
-No npm, server, build step, or dependencies required.
+`relief.js` draws a topographic illustration at a line density chosen for the viewport. It redraws on width changes. `app.js` handles previews, the Moscow clock and optional public GitHub activity. The activity API is only called when the reader opens that section.
 
-## Files
+## Product material
 
-- `index.html` — page structure.
-- `styles.css` — design and responsive layout.
-- `site.config.js` — project data, descriptions, links, stacks. **Edit this file to update projects.**
-- `app.js` — project switcher, SVG artwork, animated highlighted word, live Moscow clock, scroll reveal, public GitHub events.
-- `favicon.svg` — icon.
+- SaverYou uses a screenshot of `sample.html`, a Telegram Business HTML export with fictional messages.
+- [dot.](https://github.com/atlasru/dot/tree/main/desktop/src) shows the original desktop React view rendered locally with sample connection and traffic values.
+- [LinkScope](https://github.com/atlasru/linkscope/blob/main/ui/src/canvas.ts) uses its own graph renderer with an illustrative dataset about these six projects.
+- [HAU](https://github.com/atlasru/hau/tree/main/ui/qml) shows the original Qt Quick profile screen with an offline test profile and placeholder ID.
+- The experiments link to [SpectraScan’s pipeline](https://github.com/atlasru/SpectraScan#how-it-works) and [Prism’s theme schema](https://github.com/atlasru/prism/blob/main/src/engine/shared/prism_theme_variables.h).
 
-## Notes
-
-- Everything except the live GitHub public activity works **offline**, including the Moscow clock (Europe/Moscow time zone, with seconds and date).
-- Live activity fetches public GitHub events only when internet access is available; it displays a fallback link otherwise.
-- SVG artwork in the interactive preview is procedural and local, not actual product screenshots.
-- All existing public project descriptions and contact URLs came from `atlasru/atlasru.github.io`'s published `site.config.js` as of October 2026; descriptions are paraphrased for this design.
-- Motion respects OS/browser **Reduce motion** preference.
-- Prototype only. Your existing site or GitHub repo was **not modified**.
-
-## Revision notes (v2)
-
-- Replaced decorative `a.` card with actual Moscow time and date.
-- Removed repetitive copy and unnecessary labels in header, hero, project switcher, about and footer.
-- Replaced misaligned decorative diamond icons with aligned project numbers.
-- Simplified mobile project preview controls; project tabs remain functional.
+Inter is bundled under the SIL Open Font License. See `Inter-LICENSE.txt`. The previous illustration-led version remains on the [pixel branch](https://github.com/atlasru/atlasru.github.io/tree/design/pixel-lookout).
