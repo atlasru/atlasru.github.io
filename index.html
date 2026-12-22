@@ -3,157 +3,126 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#050505">
-  <meta name="color-scheme" content="dark">
-  <meta name="description" content="Atlas — independent developer. Building practical software around privacy, security, OSINT and curiosity.">
-  <title>atlas. — personal space</title>
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <!-- Refresh the asset versions when their contents change. GitHub Pages caches each URL separately. -->
-  <link rel="stylesheet" href="./styles.css?v=40e9e9e4032b">
-  <script src="./site.config.js?v=7ecf5adcd8d7" defer></script>
-  <script src="./app.js?v=b3fb3b03ae9f" defer></script>
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Yan’s engineering projects in privacy, communication and local data analysis.">
+  <title>atlas — Yan, software engineer</title>
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="./inter.woff2">
+  <link rel="stylesheet" href="./styles.css?v=edition2">
+  <script src="./relief.js?v=2" defer></script>
+  <script src="./app.js?v=edition1" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="page-progress" id="pageProgress" aria-hidden="true"></div>
-
-  <header class="site-header" id="top">
-    <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="Atlas home">
-        <span class="brand-symbol" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
-        <span class="brand-name">atlas<span>.</span></span>
-      </a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#work">Work</a>
-        <a href="#stack">Stack</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="header-actions">
-        
-        <a class="header-link" href="https://github.com/atlasru" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
+<body id="top">
+  <a class="skip" href="#work">Skip to projects</a>
+  <header class="shell">
+    <a class="wordmark" href="#top"><img src="./mark.svg" alt="" width="34" height="30">atlas</a>
+    <nav aria-label="Main"><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="outside" href="https://github.com/atlasru">GitHub</a>
   </header>
-
-  <main id="main">
-    <section class="hero shell" aria-labelledby="heroTitle">
-      <div class="hero-kicker eyebrow"><span class="eyebrow-pulse"></span> YAN / ATLAS <span class="kicker-sep">—</span> SOFTWARE &amp; SECURITY</div>
-      <div class="hero-title-wrap">
-        <h1 class="hero-title" id="heroTitle">
-          <span class="title-line">I build software,</span>
-          <span class="title-line title-muted">explore systems,</span>
-          <span class="title-line">and follow <span class="selection-wrap"><button type="button" class="selected-word" id="heroWord" aria-label="Change highlighted word" title="Click to change the word">curiosity.</button><i class="corner corner-tl"></i><i class="corner corner-tr"></i><i class="corner corner-bl"></i><i class="corner corner-br"></i></span></span>
-        </h1>
+  <main class="shell">
+    <section class="intro" aria-labelledby="name">
+      <div>
+        <h1 id="name">I’m Yan, the engineer behind atlas.</h1>
+        <p>I build tools for private communication, networking and local data analysis.</p>
       </div>
-      <div class="hero-bottom">
-        <p>Windows · Linux · Android<br>Security · OSINT · Networking</p>
-        <div class="hero-buttons">
-          <a class="pill pill-light" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <div class="hero-divider" aria-hidden="true"></div>
+      <figure class="terrain">
+        <canvas id="relief" width="720" height="500" tabindex="0" role="group"
+          aria-label="Interactive mountain relief" aria-describedby="rotation-help"
+          aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Home"></canvas>
+        <figcaption>
+          <span id="rotation-help"><span aria-hidden="true">↔</span> Drag to rotate<span class="keys"> or use the arrow keys. Press Home to reset.</span></span>
+          <button type="button" class="reset" hidden>Reset view</button>
+        </figcaption>
+      </figure>
     </section>
 
-    <section class="workbench-section shell" aria-label="Interactive project preview">
-      <div class="workbench" id="workbench">
-        <div class="wb-titlebar">
-          <div class="wb-titlebar-left"><span class="wb-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><strong>atlas / projects</strong></div>
-          <div class="wb-titlebar-right"><span class="wb-project-count" id="projectCount">6 PROJECTS</span></div>
-        </div>
-        <div class="wb-body">
-          <aside class="wb-sidebar" id="projectSidebar" aria-label="Choose a project" hidden>
-            <div class="wb-sidebar-top"><span>PROJECTS</span></div>
-            <div class="project-picker" id="projectPicker"></div>
-          </aside>
-          <div class="wb-viewport">
-            <div class="wb-toolbar">
-              <div class="wb-tabs"><span class="wb-tab-active" id="activeProjectBreadcrumb">SaverYou</span></div>
-            </div>
-            <div class="wb-canvas is-featured" id="wbCanvas" data-project="saveryou">
-              <div class="canvas-grid" aria-hidden="true"></div>
-              <div class="canvas-topline"><div><span class="tiny-status-dot" aria-hidden="true"></span> <span id="canvasKind">TELEGRAM BUSINESS / LIVE</span></div></div>
-              <div class="canvas-art" aria-hidden="true" id="canvasArt"><img src="./saveryou-archive.svg?v=3c2bd0dec1b0" alt="" width="720" height="360"></div>
-              <div class="canvas-info">
-                <div class="canvas-copy">
-                  <h2 id="canvasTitle">SaverYou</h2>
-                  <p id="canvasDescription">Archives Telegram Business messages and keeps a history of edits and deletions.</p>
-                  <div class="canvas-tags" id="canvasTags"><span class="canvas-tag">Python</span><span class="canvas-tag">PostgreSQL</span><span class="canvas-tag">Docker</span><span class="canvas-tag">Telegram Business API</span></div>
-                </div>
-                <a class="canvas-open" id="canvasOpen" href="https://t.me/SaverYouRobot" target="_blank" rel="noopener noreferrer" aria-label="Open SaverYou"><span>Open in Telegram</span><span aria-hidden="true">↗</span></a>
-              </div>
-              <div class="canvas-counter" id="canvasControls" hidden><button id="prevProject" aria-label="Previous project" type="button">←</button><span id="canvasCounter">01 / 06</span><button id="nextProject" aria-label="Next project" type="button">→</button></div>
-            </div>
-          </div>
-        </div>
+    <section id="work" aria-labelledby="selected">
+      <div class="section-head">
+        <h2 id="selected">Selected projects</h2>
+        <a class="outside" href="https://github.com/atlasru?tab=repositories">All repositories</a>
       </div>
-    </section>
-
-    <section class="section about-section shell" id="about" aria-labelledby="aboutTitle">
-      <div class="section-heading"><span class="section-eyebrow">01 / ABOUT</span></div>
-      <div class="about-layout">
-        <div class="about-title-col">
-          <h2 class="section-large-title" id="aboutTitle">About <span class="text-muted">me.</span></h2>
-          <div class="clock-card" aria-label="Current time in Moscow" role="group">
-            <div class="clock-head"><span class="clock-city"><span class="clock-live-dot" aria-hidden="true"></span> MOSCOW</span><span class="clock-zone">UTC+03:00</span></div>
-            <div class="clock-time" aria-live="off"><time id="moscowTime" datetime="">--:--</time><span id="moscowSeconds">--</span></div>
-            <div class="clock-date" id="moscowDate">MOSCOW LOCAL TIME</div>
-          </div>
-        </div>
-        <div class="about-text-col">
-          <p class="about-lead">I'm Yan. I develop software focused on security, privacy and OSINT.</p>
-          <div class="fact-list">
-            <div><span>PLATFORMS</span><p>Windows / Linux / Android / Web</p></div>
-            <div><span>PROJECTS</span><p><a class="about-featured-link" href="#saveryou">SaverYou</a> / LinkScope / dot. / Prism</p></div>
-          </div>
-          <div class="about-socials"><a href="https://github.com/atlasru" target="_blank" rel="noopener noreferrer">github ↗</a><a href="https://t.me/payloadlol" target="_blank" rel="noopener noreferrer">telegram ↗</a><a href="mailto:gen0l@protonmail.com">email ↗</a></div>
-        </div>
+      <div class="editions">
+        <article class="wide" id="saveryou">
+          <button type="button" class="plate archive" aria-label="Inspect the SaverYou export">
+            <img src="./export.png" width="960" height="794" alt="The meeting time in a sample chat changes from 21:00 to 21:30. Both versions appear in the export.">
+          </button>
+          <h3><a class="outside" href="https://t.me/SaverYouRobot">SaverYou</a></h3>
+          <p>I built a Telegram Business archive that keeps the original message when someone edits or deletes it.</p>
+          <a class="demo" href="./sample.html">Explore a sample export <span aria-hidden="true">→</span></a>
+          <template>HTML export with fictional messages. Expand the edit history in the sample to compare the two meeting times.</template>
+        </article>
+        <article id="dot">
+          <button type="button" class="plate connection" aria-label="Inspect the dot. desktop interface">
+            <img src="./dot.png" width="1470" height="1020" alt="The dot. desktop connection panel showing a sample node in Frankfurt.">
+          </button>
+          <h3><a class="outside" href="https://github.com/atlasru/dot">dot.</a></h3>
+          <p>A VPN client for Android and Windows. Browse nodes on a map or sort them by latency.</p>
+          <template>Windows connection view rendered from the desktop app. The selected node, connection and traffic values are test data.</template>
+        </article>
+        <article id="linkscope">
+          <button type="button" class="plate network" aria-label="Inspect the graph in LinkScope">
+            <img src="./graph.png" width="1128" height="864" loading="lazy" alt="Graph connecting the six atlas projects to their platforms, languages and frameworks.">
+          </button>
+          <h3><a class="outside" href="https://github.com/atlasru/linkscope">LinkScope</a></h3>
+          <p>A local graph editor for investigations. Link people, records and sources in a single workspace.</p>
+          <template>LinkScope’s graph renderer showing this site’s projects and the technologies they share. Select the repository to explore the editor.</template>
+        </article>
+        <article class="wide" id="hau">
+          <button type="button" class="plate identity" aria-label="Inspect the HAU profile">
+            <img src="./hau.png" width="1520" height="1120" loading="lazy" alt="An offline test profile in HAU with a placeholder Tox ID.">
+          </button>
+          <h3><a class="outside" href="https://github.com/atlasru/hau">HAU</a></h3>
+          <p>An early desktop client for Tox. Create a local identity, reopen it and copy its ID. Messaging is still in development.</p>
+          <template>Profile view rendered from HAU’s Qt interface. This is a local test profile with an all-zero placeholder ID.</template>
+        </article>
       </div>
     </section>
 
-    <section class="section work-section shell" id="work" aria-labelledby="workTitle">
-      <div class="section-heading"><span class="section-eyebrow">02 / WORK</span></div>
-      <div class="section-header-line"><h2 class="section-large-title" id="workTitle">Selected <span class="text-muted">work.</span></h2></div>
-      <article class="featured-work" id="saveryou" aria-labelledby="saveryouTitle">
-        <div class="featured-copy">
-          <p class="featured-kicker">TELEGRAM BUSINESS</p>
-          <h3 id="saveryouTitle">SaverYou</h3>
-          <p class="featured-description">Archives messages from Telegram Business chats and keeps a history of edits and deletions.</p>
-          <ul class="featured-features">
-            <li>HTML conversation export</li>
-            <li>Admin dashboard</li>
-            <li>Subscriptions via Telegram Stars</li>
-          </ul>
-          <ul class="featured-stack" aria-label="Technology stack">
-            <li>Python</li><li>PostgreSQL</li><li>Docker</li><li>Telegram Business API</li>
-          </ul>
-          <a class="pill featured-link" href="https://t.me/SaverYouRobot" target="_blank" rel="noopener noreferrer">Open in Telegram <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="featured-art" aria-hidden="true"><img src="./saveryou-archive.svg?v=3c2bd0dec1b0" alt="" width="720" height="360" loading="lazy"></div>
-      </article>
-      <div class="work-list" id="workList"></div>
-      <a class="text-link more-repos" href="https://github.com/atlasru?tab=repositories" target="_blank" rel="noopener noreferrer">Explore everything on GitHub <span aria-hidden="true">↗</span></a>
-    </section>
-
-    <section class="section stack-section shell" id="stack" aria-labelledby="stackTitle">
-      <div class="section-heading"><span class="section-eyebrow">03 / STACK</span></div>
-      <div class="stack-layout">
-        <div><h2 class="section-large-title" id="stackTitle">My <span class="text-muted">stack.</span></h2></div>
-        <div class="stack-categories" id="stackCategories"></div>
+    <section class="notes" aria-labelledby="more">
+      <h2 id="more">Experiments</h2>
+      <div class="stories">
+        <article id="spectrascan">
+          <h3><a class="outside" href="https://github.com/atlasru/SpectraScan">SpectraScan</a></h3>
+          <p>How do you track a moving object on a phone without running a detector on every frame? My Android prototype uses motion estimates between passes of the model.</p>
+          <a class="demo" href="https://github.com/atlasru/SpectraScan#how-it-works">See the tracking pipeline <span aria-hidden="true">→</span></a>
+        </article>
+        <article id="prism">
+          <h3><a class="outside" href="https://github.com/atlasru/prism">Prism</a></h3>
+          <p>In my Windows client for DDNet, players can rearrange the interface, adjust the theme and save their layout between sessions.</p>
+          <a class="demo" href="https://github.com/atlasru/prism/blob/main/src/engine/shared/prism_theme_variables.h">Explore the theme settings <span aria-hidden="true">→</span></a>
+        </article>
       </div>
     </section>
 
-    <section class="section activity-section shell" aria-labelledby="activityTitle">
-      <div class="section-heading"><span class="section-eyebrow">04 / ACTIVITY</span></div>
-      <div class="activity-layout"><div><h2 class="section-large-title" id="activityTitle">GitHub <span class="text-muted">activity.</span></h2></div><div class="activity-feed" id="activityFeed" aria-live="polite"><div class="activity-placeholder"><span class="activity-circle"></span> Loading public activity…</div></div></div>
+    <section id="about" class="split">
+      <h2>About</h2>
+      <div><p>I’m interested in what a single device can do. LinkScope keeps a whole investigation on your desktop. SpectraScan runs its detector directly on your phone.</p>
+        <details id="stack"><summary>Tools I use</summary>
+          <dl><dt>Languages</dt><dd>Python, Rust, Kotlin, C++, TypeScript</dd>
+          <dt>Frameworks</dt><dd>Tauri, Qt / QML, Jetpack Compose, React, FastAPI</dd>
+          <dt>Platforms</dt><dd>Windows, Linux, Android, Web</dd>
+          <dt>Systems</dt><dd>Xray-core, ONNX, Docker, PostgreSQL, Telegram Business API</dd></dl>
+        </details>
+        <details id="activity"><summary>Recent work on GitHub</summary><div id="feed"><a class="outside" href="https://github.com/atlasru">GitHub activity</a></div></details>
+      </div>
     </section>
-
-    <section class="section contact-section shell" id="contact" aria-labelledby="contactTitle">
-      <div class="section-heading"><span class="section-eyebrow">05 / CONTACT</span></div>
-      <div class="contact-layout"><div><h2 class="contact-title" id="contactTitle">Let's <span>talk.</span></h2></div><div class="contact-links"><a class="pill pill-light" href="https://t.me/payloadlol" target="_blank" rel="noopener noreferrer">Message on Telegram <span aria-hidden="true">↗</span></a><a class="pill pill-outline" href="mailto:gen0l@protonmail.com">Send an email <span aria-hidden="true">↗</span></a></div></div>
+    <section class="split" id="contact">
+      <h2>Contact</h2>
+      <div>
+        <a class="email" href="mailto:gen0l@protonmail.com">gen0l@protonmail.com</a>
+        <nav aria-label="Social"><a class="outside" href="https://t.me/payloadlol">Telegram</a><a class="outside" href="https://github.com/atlasru">GitHub</a></nav>
+      </div>
     </section>
   </main>
+  <footer class="shell">
+    <span>Moscow <time id="clock">UTC+3</time></span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 
-  <footer class="footer shell"><a class="footer-brand" href="#top">atlas<span>.</span></a><a href="#top">Back to top ↑</a></footer>
+  <dialog aria-labelledby="detail-title">
+    <div class="toolbar"><h2 id="detail-title"></h2><form method="dialog"><button class="close" aria-label="Close preview" autofocus>×</button></form></div>
+    <div class="zoom"><img alt=""></div>
+    <p></p><nav aria-label="Project links"></nav>
+  </dialog>
 </body>
 </html>
